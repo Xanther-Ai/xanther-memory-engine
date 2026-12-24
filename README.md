@@ -19,6 +19,8 @@
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue)](https://python.org)
 ![MCP Server](https://img.shields.io/badge/MCP-server-purple)
 ![Local-first](https://img.shields.io/badge/local--first-no%20cloud%20required-brightgreen)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-xanther-ai-xanther-memory-engine-a32c98d6/badge.svg)](https://www.tensorblock.co/mcp/servers/github-xanther-ai-xanther-memory-engine-a32c98d6)
+
 
 </div>
 
